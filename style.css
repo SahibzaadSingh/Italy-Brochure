@@ -1,0 +1,124 @@
+html {
+  scroll-behavior: smooth;
+}
+body{
+    background-color: #F7F0E5;
+}
+.navbar{
+    background-color: #66745B;
+    display: flex;
+    align-items: center;
+    justify-content: space-between ;
+    padding: 1.5rem 2rem;
+    text-decoration: none;
+}
+.navbar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.nav-links{
+    display: flex;    
+    gap: 2.5rem;
+    text-decoration: none;
+}
+.hel2{
+    position: relative;
+    overflow: hidden;
+}
+.hel2-img{
+    width: 100%;
+    display: block;
+    object-fit: cover;
+}
+.hel2-text{
+    font-family: "Italiana", sans-serif;
+    font-size: 70px;
+    position: absolute;
+    top: 9%;
+    left: 50%;
+    transform: translate(-50%, -50%);  
+    text-align: center;
+    width: 100%;
+    color: #C76B45; 
+}
+.feature-row{
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    margin: 70px auto;
+    padding: 0;
+}
+.feature-row img{
+    width: 45%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 16px;
+}
+.feature-text{
+    width: 55%;
+}
+.eyebrow {
+  display: inline-block;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  color: #C76B45;            
+  margin-bottom: 14px;
+}
+.feature-text h2 {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 40px;
+  font-weight: 600;
+  line-height: 1.18;
+  color: #262A24;            
+}
+.feature-text p {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 16px;
+  line-height: 1.7;          
+  color: #54524B;             
+  margin: 0;
+}
+.contact-form {
+  margin: 70px auto;
+  padding: 0 20px;
+  text-align: center;
+}
+.contact-form h2 {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 36px;
+  color: #262A24;
+  margin-bottom: 20px;
+}
+.contact-form form {
+  display: flex;
+  flex-direction: row;
+  gap: 12px;
+}
+.contact-form input {
+  padding: 12px 14px;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 14px;
+  border: 1px solid #D6CFC2;
+  border-radius: 8px;
+  background-color: #FAF6EE;
+  outline: none;
+}
+.contact-form input:focus {
+  border-color: #66745B;
+}
+.contact-form button {
+  padding: 12px;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 14px;
+  color: #FFFFFF;
+  background-color: #66745B;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.contact-form button:hover {
+  background-color: #C76B45;
+}
